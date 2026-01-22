@@ -1,0 +1,8 @@
+{
+  "name": "commit-wizard",
+  "version": "1.0.0",
+  "description": "AI-powered commit message generator",
+  "main": "src/index.ts",
+  "author": "Test Developer",
+  "license": "MIT"
+}

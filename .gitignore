@@ -1,0 +1,51 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Build outputs
+dist
+.next
+.turbo
+out
+build
+
+# Environment files
+.env
+.env.local
+.env*.local
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Storage
+skills-storage/
+
+# Database
+*.db
+*.sqlite
+
+# Audit reports (contain file paths)
+audit-report.json
+multi-model-audit-report.json
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Testing
+coverage
+.nyc_output
+
+# Misc
+*.tgz
+.cache

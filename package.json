@@ -1,0 +1,21 @@
+{
+  "name": "clawd-market",
+  "version": "1.0.0",
+  "description": "CLAWD Market - Agent-native marketplace for Claude Code skills with x402 payments",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "skill",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "db:push": "cd backend && npm run db:push",
+    "db:studio": "cd backend && npm run db:studio"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}

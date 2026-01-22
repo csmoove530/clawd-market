@@ -1,0 +1,20 @@
+{
+  "name": "@clawd-market/skill",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "unzipper": "^0.11.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/unzipper": "^0.10.9",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

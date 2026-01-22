@@ -1,0 +1,24 @@
+{
+  "name": "clawd-market-contracts",
+  "version": "2.0.0",
+  "description": "CLAWD Market payment splitter smart contract - Security hardened V2",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy-v2.ts --network base",
+    "deploy:v2": "hardhat run scripts/deploy-v2.ts --network base",
+    "deploy:v1": "hardhat run scripts/deploy.ts --network base",
+    "deploy:testnet": "hardhat run scripts/deploy-v2.ts --network baseSepolia",
+    "deploy:local": "hardhat run scripts/deploy-v2.ts --network localhost",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "verify": "hardhat verify --network base"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "hardhat": "^2.19.5",
+    "dotenv": "^16.4.1",
+    "@typechain/hardhat": "^9.1.0",
+    "chai": "^4.3.10"
+  }
+}
