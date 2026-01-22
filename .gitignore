@@ -9,10 +9,16 @@ dist
 out
 build
 
+# Contracts build artifacts
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
 # Environment files
 .env
 .env.local
 .env*.local
+.env.save
 backend/.env
 
 # Logs
@@ -49,3 +55,6 @@ coverage
 # Misc
 *.tgz
 .cache
+
+# Frontend (separate repo)
+frontend/
